@@ -20,3 +20,14 @@ This repository is created to practice Git and GitHub commands.
 
 ## Author
 Janel
+
+## Git Commands Practiced
+
+- git init
+- git clone
+- git add
+- git commit
+- git push
+- git pull
+- git branch
+- git merge
